@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 0 | 4 | 0 | 4 |
+| 0 | 5 | 0 | 5 |
 <!-- stats:end -->
 
 ## Problems
@@ -14,6 +14,7 @@ My solutions to LeetCode problems.
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Array, Two Pointers, Greedy | [Python3](Medium/0011-container-with-most-water/solution.py) |
+| 0031 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Array, Two Pointers | [Python3](Medium/0031-next-permutation/solution.py) |
 | 0079 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | [Python3](Medium/0079-word-search/solution.py) |
 | 0091 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | [Python3](Medium/0091-decode-ways/solution.py) |
 | 0131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | [Python3](Medium/0131-palindrome-partitioning/solution.py) |
