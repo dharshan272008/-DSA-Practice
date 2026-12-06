@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 0 | 8 | 1 | 9 |
+| 0 | 9 | 1 | 10 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@ My solutions to LeetCode problems.
 | 0023 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort | [Python3](Hard/0023-merge-k-sorted-lists/solution.py) |
 | 0031 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Medium | Array, Two Pointers | [Python3](Medium/0031-next-permutation/solution.py) |
 | 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Medium | Array, Binary Search | [Python3](Medium/0033-search-in-rotated-sorted-array/solution.py) |
+| 0045 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Array, Dynamic Programming, Greedy | [Python3](Medium/0045-jump-game-ii/solution.py) |
 | 0079 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | [Python3](Medium/0079-word-search/solution.py) |
 | 0091 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | [Python3](Medium/0091-decode-ways/solution.py) |
 | 0131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | [Python3](Medium/0131-palindrome-partitioning/solution.py) |
