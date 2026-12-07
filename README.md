@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 0 | 10 | 1 | 11 |
+| 0 | 11 | 1 | 12 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,5 +23,6 @@ My solutions to LeetCode problems.
 | 0071 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | String, Stack | [Python3](Medium/0071-simplify-path/solution.py) |
 | 0079 | [Word Search](https://leetcode.com/problems/word-search/) | Medium | Array, String, Backtracking, Depth-First Search, Matrix | [Python3](Medium/0079-word-search/solution.py) |
 | 0091 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | [Python3](Medium/0091-decode-ways/solution.py) |
+| 0116 | [Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | Medium | Linked List, Tree, Depth-First Search, Breadth-First Search, Binary Tree | [Python3](Medium/0116-populating-next-right-pointers-in-each-node/solution.py) |
 | 0131 | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | Medium | String, Dynamic Programming, Backtracking | [Python3](Medium/0131-palindrome-partitioning/solution.py) |
 <!-- problems:end -->
