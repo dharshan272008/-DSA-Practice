@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 17 | 1 | 19 |
+| 1 | 18 | 1 | 20 |
 <!-- stats:end -->
 
 ## Problems
@@ -24,6 +24,7 @@ My solutions to LeetCode problems.
 | 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | Medium | Array, Hash Table, Matrix | [Python3](Medium/0036-valid-sudoku/solution.py) |
 | 0039 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | Array, Backtracking | [Python3](Medium/0039-combination-sum/solution.py) |
 | 0040 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | Array, Backtracking | [Python3](Medium/0040-combination-sum-ii/solution.py) |
+| 0043 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math, String, Simulation | [Python3](Medium/0043-multiply-strings/solution.py) |
 | 0045 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Array, Dynamic Programming, Greedy | [Python3](Medium/0045-jump-game-ii/solution.py) |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [Python3](Medium/0054-spiral-matrix/solution.py) |
 | 0071 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | String, Stack | [Python3](Medium/0071-simplify-path/solution.py) |
