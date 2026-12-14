@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 18 | 1 | 20 |
+| 1 | 19 | 1 | 21 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0008 | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | Medium | String | [Python3](Medium/0008-string-to-integer-atoi/solution.py) |
 | 0011 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Array, Two Pointers, Greedy | [Python3](Medium/0011-container-with-most-water/solution.py) |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting | [Python3](Medium/0015-3sum/solution.py) |
 | 0018 | [4Sum](https://leetcode.com/problems/4sum/) | Medium | Array, Two Pointers, Sorting | [Python3](Medium/0018-4sum/solution.py) |
