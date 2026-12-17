@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 1 | 20 | 2 | 23 |
+| 1 | 21 | 2 | 24 |
 <!-- stats:end -->
 
 ## Problems
@@ -28,6 +28,7 @@ My solutions to LeetCode problems.
 | 0040 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | Medium | Array, Backtracking | [Python3](Medium/0040-combination-sum-ii/solution.py) |
 | 0043 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math, String, Simulation | [Python3](Medium/0043-multiply-strings/solution.py) |
 | 0045 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | Medium | Array, Dynamic Programming, Greedy | [Python3](Medium/0045-jump-game-ii/solution.py) |
+| 0047 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | Medium | Array, Backtracking, Sorting | [Python3](Medium/0047-permutations-ii/solution.py) |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [Python3](Medium/0054-spiral-matrix/solution.py) |
 | 0068 | [Text Justification](https://leetcode.com/problems/text-justification/) | Hard | Array, String, Simulation | [Python3](Hard/0068-text-justification/solution.py) |
 | 0071 | [Simplify Path](https://leetcode.com/problems/simplify-path/) | Medium | String, Stack | [Python3](Medium/0071-simplify-path/solution.py) |
